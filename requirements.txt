@@ -1,0 +1,12 @@
+praw
+pandas
+numpy
+nltk
+scikit-learn
+gensim
+transformers
+torch
+tensorflow
+matplotlib
+seaborn
+jupyter

@@ -1,0 +1,22 @@
+# Python / environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models & large files
+*.h5
+*.keras
+*.pkl
+*.zip
+
+# OS
+.DS_Store
+
+# Raw Reddit data (not redistributed)
+data/*.csv
